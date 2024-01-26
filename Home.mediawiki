@@ -13,7 +13,7 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 * '''[https://www.opencompute.org/documents/nvme-cloud-ssd-specification-v1-0a-pdf NVMe Cloud SSD Specification v1.0a]'''
 * '''[https://drive.google.com/file/d/1hL-xRtOmKumixfJ-ZFBm7ROOOvXZ4OmT/view?usp=sharing HDD Dynamics Common Language and Tool: Phase 1 – Acoustical HDD Surrogate White Paper Revision 08 June 2021 (v0.12)]
 
-*OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] or [mailto:archna@opencompute.org Archna Haylock] for a copy
+*OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
 
 * '''[https://drive.google.com/drive/folders/1D2IbzGCUVVZkHxx4uY0NWOa232gP5xb8?usp=sharing HDD Dynamics Meeting Minutes]
 * '''[https://drive.google.com/drive/folders/1vHiAQm3UJDXTHEIubS9iigXjYqWWcpCh HDD Dynamics Presentations]
