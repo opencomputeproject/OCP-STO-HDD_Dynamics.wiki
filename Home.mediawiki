@@ -7,28 +7,22 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 ==Documents==
 
-* '''[https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/66e6c43911218fa1ed171a7c62742243f11f665c.pdf Storage Project Charter]'''
-* '''[https://drive.google.com/drive/folders/1FdOmGPgIFItxp5dYTypkXl4rW9ov9w05?usp=sharing HDD Dynamics Acoustical Surrogate Drawings]'''
-* '''[https://drive.google.com/file/d/10nKNoLt4nHa1lX3IbidbzkkKIkH-CFT-/view?usp=sharing HDD Dynamics Acoustical Sensitivity and Industry Alignment on Means of Measurement Presentation]
-* '''[https://www.opencompute.org/documents/nvme-cloud-ssd-specification-v1-0a-pdf NVMe Cloud SSD Specification v1.0a]'''
-* '''[https://drive.google.com/file/d/1hL-xRtOmKumixfJ-ZFBm7ROOOvXZ4OmT/view?usp=sharing HDD Dynamics Common Language and Tool: Phase 1 – Acoustical HDD Surrogate White Paper Revision 08 June 2021 (v0.12)]
-
-:- OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] or [mailto:archna@opencompute.org Archna Haylock] for a copy
-
+* '''[https://www.opencompute.org/contributions?contributions%5Bquery%5D=HDD%20Dynamics Published documents]
 * '''[https://drive.google.com/drive/folders/1D2IbzGCUVVZkHxx4uY0NWOa232gP5xb8?usp=sharing HDD Dynamics Meeting Minutes]
 * '''[https://drive.google.com/drive/folders/1vHiAQm3UJDXTHEIubS9iigXjYqWWcpCh HDD Dynamics Presentations]
 
 ==Project Leadership==
 
 '''Incubation Committee Representative'''
-:- [mailto:jason.adrian@ocproject.net Jason Adrian] (Microsoft)
+:- [mailto:michael.allison@ocproject.net Mike Allison] (Samsung)
 
 '''Project Leads'''
-:- [mailto:dave.landsman@wdc.com Dave Landsman] (Western Digital)
-:- [mailto:amber.huffman@ocproject.net Amber Huffman] (Google)
+:- [mailto:rstenfort@meta.com Ross Stenfort] (Meta)
+:- [mailto:lee.prewitt@ocproject.net Lee Prewitt] (Microsoft)
 
 '''Workstream Leadership'''
-:- TBD
+:- [mailto:Chris.E.Peterson@dell.com Chris Peterson] (Dell)
+:- [mailto:Zakir.Quabili@wdc.com Zakir Quabili] (Western Digital)
 
 ==Get Involved==
 
@@ -43,7 +37,9 @@ Please visit the [https://www.opencompute.org/projects/storage Storage] or [http
 =Past Events=
 
 ==Recordings from Past Calls==
-
+:- [https://www.youtube.com/watch?v=3XIQ2efKDOk Aug 22, 2024]
+:- [https://www.youtube.com/watch?v=aI9CGxzols8 Jun 27, 2024]
+:- [https://www.youtube.com/watch?v=e4lRCMsM37Q May 23, 2024]
 :- [https://www.youtube.com/watch?v=PzUktnWlZCU Apr 25, 2024]
 :- [https://www.youtube.com/watch?v=0MntsoHHncY Mar 28, 2024]
 :- [https://www.youtube.com/watch?v=aqksxHHHmdM Feb 29, 2024]
